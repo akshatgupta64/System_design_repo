@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram name="Netflix Architecture" id="netflix-arch">
+    <mxGraphModel dx="1548" dy="988" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=30;fontColor=#1A1A2E;" value="&lt;font color=&quot;#E50914&quot;&gt;&lt;b&gt;Netflix&lt;/b&gt;&lt;/font&gt; – &lt;b&gt;High Level Architecture&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="640" x="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="clients" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#E57373;verticalAlign=top;fontSize=22;fontStyle=1;arcSize=6;" value="Clients" vertex="1">
+          <mxGeometry height="170" width="980" x="280" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;whiteSpace=wrap;" value="💻&#xa;Web Browser" vertex="1">
+          <mxGeometry height="110" width="210" x="330" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;whiteSpace=wrap;" value="📱&#xa;Mobile App" vertex="1">
+          <mxGeometry height="110" width="195" x="570" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;whiteSpace=wrap;" value="📺&#xa;Smart TV" vertex="1">
+          <mxGeometry height="100" width="195" x="810" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;whiteSpace=wrap;" value="🎮&#xa;Game Console" vertex="1">
+          <mxGeometry height="100" width="195" x="1050" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#9575CD;fontSize=22;align=center;verticalAlign=middle;arcSize=10;" value="&lt;b&gt;DNS + CDN (Open Connect)&lt;/b&gt;&lt;br&gt;- Global routing&amp;nbsp;&amp;nbsp;- Caching&amp;nbsp;&amp;nbsp;- Faster delivery" vertex="1">
+          <mxGeometry height="90" width="750" x="390" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;fontSize=22;align=center;verticalAlign=middle;arcSize=10;" value="&lt;b&gt;API Gateway / Load Balancer&lt;/b&gt;&lt;br&gt;- Auth&amp;nbsp;&amp;nbsp;- Rate limiting&amp;nbsp;&amp;nbsp;- Request routing" vertex="1">
+          <mxGeometry height="90" width="750" x="390" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="cdn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE7F6;strokeColor=#9575CD;fontSize=22;align=center;verticalAlign=middle;arcSize=10;" value="&lt;br&gt;&lt;b&gt;CDN&lt;/b&gt;&lt;br&gt;&lt;br&gt;- Deliver video chunks&lt;br&gt;- Closer to users" vertex="1">
+          <mxGeometry height="180" width="250" x="1250" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="micro" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;verticalAlign=top;fontSize=22;fontStyle=1;arcSize=6;" value="Microservices" vertex="1">
+          <mxGeometry height="210" width="1020" x="120" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#81C784;fontSize=22;align=center;verticalAlign=middle;arcSize=8;" value="👤&lt;br&gt;&lt;b&gt;User Service&lt;/b&gt;&lt;br&gt;(profiles, auth)" vertex="1">
+          <mxGeometry height="130" width="170" x="140" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#81C784;fontSize=22;align=center;verticalAlign=middle;arcSize=8;" value="▦▦&lt;br&gt;&lt;b&gt;Catalog Service&lt;/b&gt;&lt;br&gt;(movies, shows)" vertex="1">
+          <mxGeometry height="130" width="170" x="330" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#81C784;fontSize=22;align=center;verticalAlign=middle;arcSize=8;" value="🔍&lt;br&gt;&lt;b&gt;Search Service&lt;/b&gt;&lt;br&gt;(search, metadata)" vertex="1">
+          <mxGeometry height="130" width="170" x="520" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#81C784;fontSize=22;align=center;verticalAlign=middle;arcSize=8;" value="▶&lt;br&gt;&lt;b&gt;Playback Service&lt;/b&gt;&lt;br&gt;(streaming, license)" vertex="1">
+          <mxGeometry height="130" width="170" x="710" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#81C784;fontSize=22;align=center;verticalAlign=middle;arcSize=8;" value="★&lt;br&gt;&lt;b&gt;Recommendation Service&lt;/b&gt;&lt;br&gt;(ML based)" vertex="1">
+          <mxGeometry height="130" width="220" x="900" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="dataLayer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;verticalAlign=top;fontSize=22;fontStyle=1;arcSize=6;" value="Data Layer" vertex="1">
+          <mxGeometry height="190" width="800" x="40" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;whiteSpace=wrap;" value="🗃&lt;br&gt;&lt;b&gt;User DB&lt;/b&gt;&lt;br&gt;(users, profiles)" vertex="1">
+          <mxGeometry height="130" width="180" x="70" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;whiteSpace=wrap;" value="🗃&lt;br&gt;&lt;b&gt;Catalog DB&lt;/b&gt;&lt;br&gt;(movies, metadata)" vertex="1">
+          <mxGeometry height="120" width="180" x="260" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;whiteSpace=wrap;" value="🗃&lt;br&gt;&lt;b&gt;History DB&lt;/b&gt;&lt;br&gt;(watch history)" vertex="1">
+          <mxGeometry height="120" width="180" x="450" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;whiteSpace=wrap;" value="🗃&lt;br&gt;&lt;b&gt;Recommendation DB&lt;/b&gt;&lt;br&gt;(ML data)" vertex="1">
+          <mxGeometry height="120" width="180" x="640" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FFB74D;fontSize=22;align=center;verticalAlign=middle;arcSize=10;" value="💾&lt;br&gt;&lt;b&gt;Caching Layer&lt;/b&gt;&lt;br&gt;- Redis / Memcached&lt;br&gt;- Faster responses" vertex="1">
+          <mxGeometry height="190" width="280" x="870" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="video" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2F1;strokeColor=#4DB6AC;fontSize=22;align=center;verticalAlign=middle;arcSize=10;" value="🖥&lt;br&gt;&lt;b&gt;Video Storage &amp;amp; Encoding&lt;/b&gt;&lt;br&gt;- Object Storage (S3)&lt;br&gt;- Encode to multiple bitrates" vertex="1">
+          <mxGeometry height="190" width="330" x="1190" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="clients" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=22;" target="dns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="dns" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=22;" target="gateway">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="gateway" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=22;" target="micro">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="gateway" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;exitX=1;exitY=0.5;entryX=0.5;entryY=0;fontSize=22;" target="cdn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="micro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;fontSize=22;" target="cdn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="micro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=22;" target="dataLayer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="dataLayer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;fontSize=22;" target="cache">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="cache" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;endArrow=block;fontSize=22;" target="video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="cdn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;fontSize=22;" target="video">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
